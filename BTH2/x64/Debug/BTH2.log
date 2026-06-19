@@ -1,0 +1,3 @@
+﻿  BT08.cpp
+D:\GitHubCode\CSLT\BTH2\BTH2\BT08.cpp(9,21): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  BTH2.vcxproj -> D:\GitHubCode\CSLT\BTH2\x64\Debug\BTH2.exe

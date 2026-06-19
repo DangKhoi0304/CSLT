@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHubCode\\CSLT\\BTH2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT08.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|solutionrelative:BTH2\\BT08.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|solutionrelative:BTH2\\BT07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT06.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|solutionrelative:BTH2\\BT06.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT05.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|solutionrelative:BTH2\\BT05.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT02.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|solutionrelative:BTH2\\BT02.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT04.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|solutionrelative:BTH2\\BT04.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT03.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|solutionrelative:BTH2\\BT03.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1CAA2D21-654D-4694-9954-D81E41073A16}|BTH2\\BTH2.vcxproj|solutionrelative:BTH2\\BT01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BT08.cpp",
+              "DocumentMoniker": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT08.cpp",
+              "RelativeDocumentMoniker": "BTH2\\BT08.cpp",
+              "ToolTip": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT08.cpp",
+              "RelativeToolTip": "BTH2\\BT08.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-19T07:22:26.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BT07.cpp",
+              "DocumentMoniker": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT07.cpp",
+              "RelativeDocumentMoniker": "BTH2\\BT07.cpp",
+              "ToolTip": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT07.cpp",
+              "RelativeToolTip": "BTH2\\BT07.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-19T07:21:44.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BT06.cpp",
+              "DocumentMoniker": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT06.cpp",
+              "RelativeDocumentMoniker": "BTH2\\BT06.cpp",
+              "ToolTip": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT06.cpp",
+              "RelativeToolTip": "BTH2\\BT06.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-19T07:20:48.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BT05.cpp",
+              "DocumentMoniker": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT05.cpp",
+              "RelativeDocumentMoniker": "BTH2\\BT05.cpp",
+              "ToolTip": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT05.cpp",
+              "RelativeToolTip": "BTH2\\BT05.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-19T07:20:22.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BT04.cpp",
+              "DocumentMoniker": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT04.cpp",
+              "RelativeDocumentMoniker": "BTH2\\BT04.cpp",
+              "ToolTip": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT04.cpp",
+              "RelativeToolTip": "BTH2\\BT04.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-19T07:19:53.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BT03.cpp",
+              "DocumentMoniker": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT03.cpp",
+              "RelativeDocumentMoniker": "BTH2\\BT03.cpp",
+              "ToolTip": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT03.cpp",
+              "RelativeToolTip": "BTH2\\BT03.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-19T07:19:31.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BT02.cpp",
+              "DocumentMoniker": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT02.cpp",
+              "RelativeDocumentMoniker": "BTH2\\BT02.cpp",
+              "ToolTip": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT02.cpp",
+              "RelativeToolTip": "BTH2\\BT02.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-19T07:19:05.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BT01.cpp",
+              "DocumentMoniker": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT01.cpp",
+              "RelativeDocumentMoniker": "BTH2\\BT01.cpp",
+              "ToolTip": "D:\\GitHubCode\\CSLT\\BTH2\\BTH2\\BT01.cpp",
+              "RelativeToolTip": "BTH2\\BT01.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-19T07:17:51.117Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
